@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>Minha primeira página web!</h1>
+        <p>Olá, meu nome é Adrielly, tenho 19 anos e moro em Osasco.
+            Recentemente terminei o Ensino Médio e já estou cursando a faculda de DSM na Fatec Osasco. Meu objetivo de vida é concluir a faculdade, me especializar na aérea e seguir minha carreira profissional fora do Brasil.
+            Meus pensamentos de vida era cursar Fisioterapia, mas as coisas mudam, né?!
+            Quero casar e ter um casal de filhos. Nos meu tempo livre gosto de cozinhar, assistir séries, e claro, dormir!
+        </p>
+        <h2>Html;</h2> <abbr title> HTML: HyperText Markup Language. É a linguagem padrão para
+            criar páginas da web.
+            Não é uma linguagem de programação,
+            mas sim de marcação, pois organiza o conteúdo por meio de
+            tags.
+        </abbr>
+        <br>
+        <address>Rua Serra dos Itatins, 536, Osasco-SP</address>
+        <h2>Tecnologia;</h2> <p> A tecnologia <q>amplia,</q> nossas capacidades e transforma nossas ideias em realidade </p> <blockquote>A tecnologia é o grande motor da mudança</blockquote>
+ 
+        <ol>
+            <li>javascript</li>
+            <li>phyton</li>
+            <li>ruby</li>
+        </ol>
+ 
+        <ul>
+            <li>cozinhar</li>
+            <li>assistir series</li>
+            <li>dormir</li>
+        </ul>
+ 
+        <img src="./assets/ft.a.jpeg"Minha foto=""> <br> <br>
+        <a href="google.com">clique aqui</a> <br>
+        <br>
+        <h2>Tabela</h2>
+        <table border="1">
+            <tr>
+                <td>Iphone 17</td>
+                <td>+- R$9.000 a R$13.000</td>
+            </tr>
+            <tr>
+                <td>Samsung Galaxy S25</td>
+                <td>+- 8.800 a 10.000</td>
+            </tr> <br>
+        </table><br>
+        <div>O futuro está em cada dispositivo, e o <span>desenvolvedor multiplataforma</span> é quem conecta todos eles.</div>
+ 
+ 
+ 
+    </body>
+</html>
+ 
+ 
+ 
